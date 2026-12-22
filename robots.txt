@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://securite.gentica.fr/sitemap.xml
